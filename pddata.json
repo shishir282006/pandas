@@ -1,0 +1,4 @@
+[
+{"id": 1, "name": "Alice", "address":{"city":"Delhi","pincode":"110001"}},
+{"id": 2, "name":"Bob", "address":{"city":"Mumbai","pincode":"400001"}}
+]
